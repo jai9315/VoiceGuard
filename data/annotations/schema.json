@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://voiceguard.local/schemas/call_annotation.json",
+  "title": "VoiceGuard call annotation (3-level: call / turn / critical-span)",
+  "description": "One file per call variant: {call_id}_{channel_condition}.json. All channel variants (C0-C5) of a source call share the same call_id and split.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "call_id",
+    "scenario_id",
+    "is_scam",
+    "language",
+    "speaker_pair_id",
+    "caller_id",
+    "recipient_id",
+    "audio_type",
+    "generator_name",
+    "channel_condition",
+    "split",
+    "script_id",
+    "turns",
+    "critical_spans",
+    "first_harmful_action_sec"
+  ],
+  "properties": {
+    "call_id": {"type": "string", "minLength": 1},
+    "scenario_id": {"type": "integer", "minimum": 1, "maximum": 6},
+    "is_scam": {"type": "boolean"},
+    "language": {"type": "string", "enum": ["te-en", "hi-en"]},
+    "speaker_pair_id": {"type": "string", "minLength": 1},
+    "caller_id": {"type": "string", "minLength": 1},
+    "recipient_id": {"type": "string", "minLength": 1},
+    "audio_type": {"type": "string", "enum": ["genuine", "tts_clone", "offline_vc", "live_vc"]},
+    "generator_name": {"type": ["string", "null"]},
+    "channel_condition": {"type": "string", "enum": ["C0", "C1", "C2", "C3", "C4", "C5"]},
+    "split": {"type": "string", "enum": ["train", "dev", "test"]},
+    "script_id": {"type": "string", "minLength": 1},
+    "turns": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/turn"}},
+    "critical_spans": {"type": "array", "items": {"$ref": "#/$defs/critical_span"}},
+    "first_harmful_action_sec": {"type": ["number", "null"], "minimum": 0}
+  },
+  "$defs": {
+    "turn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "turn_id",
+        "speaker_role",
+        "start_sec",
+        "end_sec",
+        "transcript",
+        "language_mix",
+        "is_scam_progression"
+      ],
+      "properties": {
+        "turn_id": {"type": "string", "minLength": 1},
+        "speaker_role": {"type": "string", "enum": ["caller", "recipient"]},
+        "start_sec": {"type": "number", "minimum": 0},
+        "end_sec": {"type": "number", "minimum": 0},
+        "transcript": {"type": "string"},
+        "language_mix": {"type": "string", "enum": ["en", "te", "hi", "te-en", "hi-en"]},
+        "is_scam_progression": {"type": "boolean"}
+      }
+    },
+    "critical_span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["span_id", "turn_id", "span_type", "text", "start_sec", "end_sec"],
+      "properties": {
+        "span_id": {"type": "string", "minLength": 1},
+        "turn_id": {"type": "string", "minLength": 1},
+        "span_type": {
+          "type": "string",
+          "enum": [
+            "NEGATION",
+            "AMOUNT",
+            "IDENTITY_CLAIM",
+            "CREDENTIAL_REQUEST",
+            "PAYMENT_REQUEST",
+            "REMOTE_ACCESS_REQUEST",
+            "URGENCY_SECRECY"
+          ]
+        },
+        "text": {"type": "string", "minLength": 1},
+        "start_sec": {"type": "number", "minimum": 0},
+        "end_sec": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #070b12;
+  color: #dbe4f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle grid background for the cybersecurity console feel. */
+.vg-grid-bg {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Thin custom scrollbar. */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1421;
+}
+::-webkit-scrollbar-thumb {
+  background: #243246;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #324463;
+}
+
+/* Reusable panel surface. */
+@layer components {
+  .vg-panel {
+    @apply rounded-lg border border-vg-line bg-vg-panel/80 backdrop-blur-sm;
+  }
+  .vg-panel-header {
+    @apply flex items-center justify-between border-b border-vg-line px-4 py-2.5;
+  }
+  .vg-chip {
+    @apply inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-medium;
+  }
+  .vg-btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md border border-vg-line
+      bg-vg-panel2 px-3 py-1.5 text-sm font-medium text-vg-text
+      transition-colors hover:border-vg-accent/60 hover:text-vg-accent
+      disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .vg-btn-primary {
+    @apply vg-btn border-vg-accent/50 bg-vg-accent/10 text-vg-accent
+      hover:bg-vg-accent/20;
+  }
+  .vg-btn-danger {
+    @apply vg-btn border-vg-crit/50 bg-vg-crit/10 text-vg-crit
+      hover:bg-vg-crit/20;
+  }
+  .vg-stat {
+    @apply rounded-md border border-vg-line bg-vg-panel2/60 px-3 py-2;
+  }
+}

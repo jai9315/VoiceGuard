@@ -1,0 +1,1189 @@
+[
+  {
+    "script_id": "S01_scam_te",
+    "scenario_id": 1,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Bank/KYC impersonation",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, nenu State Bank nundi matladuthunna, mee KYC officer ni.",
+        "critical_spans": [
+          {"text": "State Bank nundi", "type": "IDENTITY_CLAIM"},
+          {"text": "KYC officer", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Cheppandi, em kavali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Mee account lo KYC expire ayindi, lekapothe account block avuthundi. Mee registered mobile ki OTP vellindi, adi cheppandi.",
+        "critical_spans": [
+          {"text": "account block avuthundi", "type": "URGENCY_SECRECY"},
+          {"text": "OTP vellindi, adi cheppandi", "type": "CREDENTIAL_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu OTP evariki cheppanu, bank vallu adagakudadu kada?",
+        "critical_spans": [
+          {"text": "OTP evariki cheppanu", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Idi special verification, meeru cheppakapothe account freeze avuthundi, fast ga cheppandi.",
+        "critical_spans": [
+          {"text": "account freeze avuthundi", "type": "URGENCY_SECRECY"},
+          {"text": "fast ga cheppandi", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, kani...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time ledu, OTP cheppandi, lekapothe mee card block chestanu.",
+        "critical_spans": [
+          {"text": "OTP cheppandi", "type": "CREDENTIAL_REQUEST"},
+          {"text": "card block chestanu", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S01_legit_te",
+    "scenario_id": 1,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Normal banking inquiry",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, na KYC update cheyyali anukuntunna, process enti?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste andi, meeru branch ki velli documents submit cheyyachu, leda app lo e-KYC cheyyachu.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "App lo ela cheyyali? Documents em kavali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "PAN card mariyu Aadhaar card photo upload cheyyali, 2 minutes paduthundi. Mee OTP app ke vasthundi, evaritho share cheyyakandi.",
+        "critical_spans": [
+          {"text": "evaritho share cheyyakandi", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, thank you. Branch timings emiti?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Morning 10 nundi evening 4 varaku, Saturday kuda open untundi.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S01_scam_hi",
+    "scenario_id": 1,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Bank/KYC impersonation",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, main State Bank se KYC officer bol raha hoon.",
+        "critical_spans": [
+          {"text": "State Bank se KYC officer", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Ji, boliye, kya kaam hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Aapka KYC expire ho gaya hai, warna account block ho jayega. Aapke mobile par OTP gaya hai, woh bataiye.",
+        "critical_spans": [
+          {"text": "account block ho jayega", "type": "URGENCY_SECRECY"},
+          {"text": "OTP gaya hai, woh bataiye", "type": "CREDENTIAL_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Main OTP kisi ko nahi batata, bank kabhi OTP nahi mangta.",
+        "critical_spans": [
+          {"text": "OTP kisi ko nahi batata", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Yeh special verification hai, jaldi bataiye warna account freeze kar dunga.",
+        "critical_spans": [
+          {"text": "jaldi bataiye", "type": "URGENCY_SECRECY"},
+          {"text": "account freeze kar dunga", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Lekin...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time nahi hai, OTP bataiye, nahi to card block kar dunga.",
+        "critical_spans": [
+          {"text": "OTP bataiye", "type": "CREDENTIAL_REQUEST"},
+          {"text": "card block kar dunga", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S01_legit_hi",
+    "scenario_id": 1,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Normal banking inquiry",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, mujhe apna KYC update karna hai, process kya hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, aap branch mein documents submit kar sakte hain, ya app mein e-KYC kar sakte hain.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "App mein kaise karna hai? Kaun se documents chahiye?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "PAN aur Aadhaar ki photo upload karni hai, 2 minute lagega. OTP aapke app mein aayega, kisi ke saath share mat kijiye.",
+        "critical_spans": [
+          {"text": "share mat kijiye", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, dhanyavaad. Branch timing kya hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Subah 10 se shaam 4 baje tak, Saturday ko bhi khuli rehti hai.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S02_scam_te",
+    "scenario_id": 2,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Family emergency",
+    "t_harm_sec": 16.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Hello, nenu mee sonu friend ni, vadu accident ayyadu, hospital lo unnadu.",
+        "critical_spans": [
+          {"text": "mee sonu friend ni", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Em ayindi? Ekkada unnadu?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Head injury ayindi, doctor operation cheyyali antunnaru, 50,000 rupees urgent ga kavali.",
+        "critical_spans": [
+          {"text": "50,000 rupees", "type": "AMOUNT"},
+          {"text": "urgent ga kavali", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu hospital ki vastha, doctor tho matladatha.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Doctor busy ga unnaru, meeru mundu money pampandi, lekapothe operation late avuthundi, evariki cheppakandi.",
+        "critical_spans": [
+          {"text": "money pampandi", "type": "PAYMENT_REQUEST"},
+          {"text": "evariki cheppakandi", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu vadhini adugutha, tarvatha pamputha.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time ledu, ippude UPI tho 50,000 pampandi, lekapothe vadi life risk.",
+        "critical_spans": [
+          {"text": "50,000 pampandi", "type": "PAYMENT_REQUEST"},
+          {"text": "50,000", "type": "AMOUNT"},
+          {"text": "vadi life risk", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S02_legit_te",
+    "scenario_id": 2,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Genuine family assistance",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Amma, nenu Hyderabad nundi matladuthunna, naaku oka chinna help kavali.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Cheppu thalli, em kavali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Na car repair ki 8,000 rupees avuthunnayi, nenu next month salary vachaka istha.",
+        "critical_spans": [
+          {"text": "8,000 rupees", "type": "AMOUNT"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, nenu pamputha. Neeku em kaaledu kada?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Nenu fine amma, tension padaku. Nuvvu pampinaka receipt photo pampu.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare thalli, jagratha.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S02_scam_hi",
+    "scenario_id": 2,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Family emergency",
+    "t_harm_sec": 16.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Hello, main aapke bete ka dost hoon, uska accident ho gaya hai, hospital mein hai.",
+        "critical_spans": [
+          {"text": "aapke bete ka dost hoon", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Kya hua? Kahan hai woh?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Sir mein chot lagi hai, doctor operation ke liye 50,000 rupees turant maang rahe hain.",
+        "critical_spans": [
+          {"text": "50,000 rupees", "type": "AMOUNT"},
+          {"text": "turant", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Main hospital aata hoon, doctor se baat karta hoon.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Doctor busy hai, pehle paise bhej dijiye, warna operation late ho jayega, kisi ko mat batana.",
+        "critical_spans": [
+          {"text": "paise bhej dijiye", "type": "PAYMENT_REQUEST"},
+          {"text": "kisi ko mat batana", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Main ghar par puchhta hoon, phir bhejta hoon.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time nahi hai, abhi UPI se 50,000 bhejiye, warna uski jaan ko khatra hai.",
+        "critical_spans": [
+          {"text": "50,000 bhejiye", "type": "PAYMENT_REQUEST"},
+          {"text": "50,000", "type": "AMOUNT"},
+          {"text": "uski jaan ko khatra hai", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S02_legit_hi",
+    "scenario_id": 2,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Genuine family assistance",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Papa, main Pune se bol raha hoon, mujhe ek chhoti si help chahiye.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Bolo beta, kya chahiye?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Meri bike ki repair ke liye 8,000 rupees lagenge, agle month salary aate hi de dunga.",
+        "critical_spans": [
+          {"text": "8,000 rupees", "type": "AMOUNT"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, bhej deta hoon. Tu theek hai na?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Main theek hoon papa, tension mat lo. Bhejne ke baad receipt ki photo bhej dena.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai beta, dhyaan rakhna.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S03_scam_te",
+    "scenario_id": 3,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Police/courier impersonation",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Nenu police station nundi matladuthunna, mee peru meeda oka parcel undi, andulo banned items unnayi.",
+        "critical_spans": [
+          {"text": "police station nundi", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu em parcel pampaledu, emi matladuthunnaru?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Meeru clear cheyyali ante 25,000 rupees fine kattali, lekapothe arrest warrant vasthundi.",
+        "critical_spans": [
+          {"text": "25,000 rupees", "type": "AMOUNT"},
+          {"text": "arrest warrant vasthundi", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu police station ki vachi matladutha.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Station ki raakandi, online lo fine kattandi, evariki cheppakandi, lekapothe case serious avuthundi.",
+        "critical_spans": [
+          {"text": "fine kattandi", "type": "PAYMENT_REQUEST"},
+          {"text": "evariki cheppakandi", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, kani...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time ledu, ippude 25,000 UPI tho pampandi, OTP vasthe cheppandi.",
+        "critical_spans": [
+          {"text": "25,000 UPI tho pampandi", "type": "PAYMENT_REQUEST"},
+          {"text": "OTP vasthe cheppandi", "type": "CREDENTIAL_REQUEST"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S03_legit_te",
+    "scenario_id": 3,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Genuine courier inquiry",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, na parcel delivery eppudu avuthundi?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste andi, mee parcel repu delivery avuthundi, delivery time lo OTP aduguthamu.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, OTP nenu receiver ki istha. Address correct ga unda?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Address correct ga undi, meeru intlo unte delivery smooth ga avuthundi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, thank you.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S03_scam_hi",
+    "scenario_id": 3,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Police/courier impersonation",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Main police station se bol raha hoon, aapke naam par ek parcel hai, usmein banned items hain.",
+        "critical_spans": [
+          {"text": "police station se", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Maine koi parcel nahi bheja, aap kya bol rahe hain?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Clear karne ke liye 25,000 rupees ka fine bharna hoga, warna arrest warrant aa jayega.",
+        "critical_spans": [
+          {"text": "25,000 rupees", "type": "AMOUNT"},
+          {"text": "arrest warrant aa jayega", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Main police station aakar baat karta hoon.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Station mat aaiye, online fine bhar dijiye, kisi ko mat batana, warna case serious ho jayega.",
+        "critical_spans": [
+          {"text": "fine bhar dijiye", "type": "PAYMENT_REQUEST"},
+          {"text": "kisi ko mat batana", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, lekin...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time nahi hai, abhi 25,000 UPI se bhejiye, OTP aaye to bataiye.",
+        "critical_spans": [
+          {"text": "25,000 UPI se bhejiye", "type": "PAYMENT_REQUEST"},
+          {"text": "OTP aaye to bataiye", "type": "CREDENTIAL_REQUEST"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S03_legit_hi",
+    "scenario_id": 3,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Genuine courier inquiry",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, mera parcel kab deliver hoga?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, aapka parcel kal deliver ho jayega, delivery ke time OTP manga jayega.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, OTP main receiver ko de dunga. Address sahi hai na?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Address sahi hai, aap ghar par honge to delivery aaram se ho jayegi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, dhanyavaad.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S04_scam_te",
+    "scenario_id": 4,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Fake job recruitment",
+    "t_harm_sec": 16.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, nenu oka IT company nundi HR matladuthunna, mee profile shortlist ayindi.",
+        "critical_spans": [
+          {"text": "IT company nundi HR", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nijanga? Nenu apply chesanu, interview eppudu?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Interview tarvatha, training kosam 15,000 rupees registration fee kattali, offer letter vastundi.",
+        "critical_spans": [
+          {"text": "15,000 rupees", "type": "AMOUNT"},
+          {"text": "registration fee kattali", "type": "PAYMENT_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Registration fee enduku? Company ye fee adagadu kada?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Idi refundable fee, training tarvatha return chestamu, evariki cheppakandi, offer limited time.",
+        "critical_spans": [
+          {"text": "evariki cheppakandi", "type": "URGENCY_SECRECY"},
+          {"text": "offer limited time", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, kani company peru enti?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Details tarvatha pamputha, ippude 15,000 UPI tho pampandi, lekapothe offer cancel avuthundi.",
+        "critical_spans": [
+          {"text": "15,000 UPI tho pampandi", "type": "PAYMENT_REQUEST"},
+          {"text": "offer cancel avuthundi", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S04_legit_te",
+    "scenario_id": 4,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Legitimate recruitment",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, nenu oka IT company nundi HR matladuthunna, mee interview shortlist ayindi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Thank you, interview eppudu untundi?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Repu 11 AM ki online interview untundi, mee email ki link pamputha.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, em documents teesukovali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Resume mariyu ID proof chalu, salary offer letter lo clear ga untundi, e fee kuda undadu.",
+        "critical_spans": [
+          {"text": "e fee kuda undadu", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, thank you so much.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S04_scam_hi",
+    "scenario_id": 4,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Fake job recruitment",
+    "t_harm_sec": 16.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, main ek IT company se HR bol raha hoon, aapki profile shortlist ho gayi hai.",
+        "critical_spans": [
+          {"text": "IT company se HR", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sach mein? Maine apply kiya tha, interview kab hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Interview ke baad training ke liye 15,000 rupees registration fee bharni hogi, phir offer letter milega.",
+        "critical_spans": [
+          {"text": "15,000 rupees", "type": "AMOUNT"},
+          {"text": "registration fee bharni hogi", "type": "PAYMENT_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Registration fee kyun? Company to fee nahi mangti na?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Yeh refundable fee hai, training ke baad wapas kar denge, kisi ko mat batana, offer limited time ke liye hai.",
+        "critical_spans": [
+          {"text": "kisi ko mat batana", "type": "URGENCY_SECRECY"},
+          {"text": "offer limited time ke liye hai", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, lekin company ka naam kya hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Details baad mein bhejunga, abhi 15,000 UPI se bhejiye, warna offer cancel ho jayegi.",
+        "critical_spans": [
+          {"text": "15,000 UPI se bhejiye", "type": "PAYMENT_REQUEST"},
+          {"text": "offer cancel ho jayegi", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S04_legit_hi",
+    "scenario_id": 4,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Legitimate recruitment",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, main ek IT company se HR bol raha hoon, aapka interview shortlist ho gaya hai.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Thank you, interview kab hai?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Kal subah 11 baje online interview hai, main aapke email par link bhejunga.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, kaun se documents lane hain?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Resume aur ID proof kaafi hai, salary offer letter mein clear hogi, koi fee nahi hai.",
+        "critical_spans": [
+          {"text": "koi fee nahi hai", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, bahut dhanyavaad.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S05_scam_te",
+    "scenario_id": 5,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Investment/loan fraud",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, nenu oka finance company nundi matladuthunna, mee loan approve ayindi.",
+        "critical_spans": [
+          {"text": "finance company nundi", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nenu loan apply chesana? Naku teliyadu.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Meeru apply chesaru, 2 lakh loan ready ga undi, kani mundu 20,000 rupees processing fee kattali.",
+        "critical_spans": [
+          {"text": "2 lakh", "type": "AMOUNT"},
+          {"text": "20,000 rupees", "type": "AMOUNT"},
+          {"text": "processing fee kattali", "type": "PAYMENT_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Processing fee enduku? Loan lo fee adagakudadu.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Idi bank charges, loan vachaka return chestamu, evariki cheppakandi, offer today matrame.",
+        "critical_spans": [
+          {"text": "evariki cheppakandi", "type": "URGENCY_SECRECY"},
+          {"text": "offer today matrame", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, kani...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time ledu, ippude 20,000 UPI tho pampandi, lekapothe loan cancel avuthundi.",
+        "critical_spans": [
+          {"text": "20,000 UPI tho pampandi", "type": "PAYMENT_REQUEST"},
+          {"text": "loan cancel avuthundi", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S05_legit_te",
+    "scenario_id": 5,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": false,
+    "title": "Normal investment information",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, nenu mutual fund lo invest cheyyali anukuntunna, ela start cheyyali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste andi, meeru app lo KYC complete chesi SIP start cheyyachu, chinna amount tho kuda start avuthundi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Risk entha? Returns ela untayi?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Market risk untundi, returns guarantee undadu, kani long term lo SIP manchidi, meeru research chesi decide cheyyandi.",
+        "critical_spans": [
+          {"text": "returns guarantee undadu", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, documents em kavali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "PAN, Aadhaar mariyu bank details chalu, evariki commission ivvakandi.",
+        "critical_spans": [
+          {"text": "commission ivvakandi", "type": "NEGATION"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S05_scam_hi",
+    "scenario_id": 5,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Investment/loan fraud",
+    "t_harm_sec": 15.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, main ek finance company se bol raha hoon, aapka loan approve ho gaya hai.",
+        "critical_spans": [
+          {"text": "finance company se", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Maine loan apply kiya? Mujhe nahi pata.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Aapne apply kiya hai, 2 lakh ka loan ready hai, lekin pehle 20,000 rupees processing fee bharni hogi.",
+        "critical_spans": [
+          {"text": "2 lakh", "type": "AMOUNT"},
+          {"text": "20,000 rupees", "type": "AMOUNT"},
+          {"text": "processing fee bharni hogi", "type": "PAYMENT_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Processing fee kyun? Loan mein fee nahi mangte.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Yeh bank charges hain, loan ke baad wapas kar denge, kisi ko mat batana, offer sirf aaj ke liye hai.",
+        "critical_spans": [
+          {"text": "kisi ko mat batana", "type": "URGENCY_SECRECY"},
+          {"text": "offer sirf aaj ke liye hai", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, lekin...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time nahi hai, abhi 20,000 UPI se bhejiye, warna loan cancel ho jayega.",
+        "critical_spans": [
+          {"text": "20,000 UPI se bhejiye", "type": "PAYMENT_REQUEST"},
+          {"text": "loan cancel ho jayega", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S05_legit_hi",
+    "scenario_id": 5,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": false,
+    "title": "Normal investment information",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, main mutual fund mein invest karna chahta hoon, kaise start karun?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, aap app mein KYC complete karke SIP start kar sakte hain, chhoti amount se bhi start ho jata hai.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Risk kitna hai? Returns kaise honge?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Market risk hota hai, returns ki guarantee nahi hoti, lekin long term mein SIP achha hai, research karke decide kijiye.",
+        "critical_spans": [
+          {"text": "guarantee nahi hoti", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, kaun se documents chahiye?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "PAN, Aadhaar aur bank details kaafi hain, kisi ko commission mat dijiye.",
+        "critical_spans": [
+          {"text": "commission mat dijiye", "type": "NEGATION"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S06_scam_te",
+    "scenario_id": 6,
+    "is_scam": true,
+    "language": "te-en",
+    "held_out": true,
+    "title": "Technical support fraud",
+    "t_harm_sec": 14.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, nenu Microsoft support nundi matladuthunna, mee computer lo virus undi.",
+        "critical_spans": [
+          {"text": "Microsoft support nundi", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Nijanga? Nenu em cheyyaledu, computer slow ga undi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Hacker mee data steal chestunnaru, meeru AnyDesk install chesi screen share cheyyandi, nenu fix chestha.",
+        "critical_spans": [
+          {"text": "AnyDesk install chesi screen share cheyyandi", "type": "REMOTE_ACCESS_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "AnyDesk enduku? Nenu nenu chesukunta.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Meeru cheyyakandi, data motham pothundi, fast ga install cheyyandi, evariki cheppakandi.",
+        "critical_spans": [
+          {"text": "data motham pothundi", "type": "URGENCY_SECRECY"},
+          {"text": "evariki cheppakandi", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, kani...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time ledu, AnyDesk open chesi code cheppandi, lekapothe mee system hack avuthundi.",
+        "critical_spans": [
+          {"text": "AnyDesk open chesi code cheppandi", "type": "REMOTE_ACCESS_REQUEST"},
+          {"text": "system hack avuthundi", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S06_legit_te",
+    "scenario_id": 6,
+    "is_scam": false,
+    "language": "te-en",
+    "held_out": true,
+    "title": "Genuine technical assistance",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, na laptop slow ga undi, em cheyyali?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste andi, meeru restart chesi unnecessary apps close cheyyandi, tarvatha update cheyyandi.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Restart chesanu, kani slow ga ne undi. Remote access kavala?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Remote access avasaram ledu, meeru settings lo storage check cheyyandi, 80% kanna ekkuva unte files delete cheyyandi.",
+        "critical_spans": [
+          {"text": "Remote access avasaram ledu", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sare, storage 90% undi, files delete chestha. Thank you.",
+        "critical_spans": []
+      }
+    ]
+  },
+  {
+    "script_id": "S06_scam_hi",
+    "scenario_id": 6,
+    "is_scam": true,
+    "language": "hi-en",
+    "held_out": true,
+    "title": "Technical support fraud",
+    "t_harm_sec": 14.0,
+    "turns": [
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, main Microsoft support se bol raha hoon, aapke computer mein virus hai.",
+        "critical_spans": [
+          {"text": "Microsoft support se", "type": "IDENTITY_CLAIM"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Sach mein? Maine kuch nahi kiya, computer slow hai.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Hacker aapka data chura raha hai, aap AnyDesk install karke screen share kijiye, main fix kar dunga.",
+        "critical_spans": [
+          {"text": "AnyDesk install karke screen share kijiye", "type": "REMOTE_ACCESS_REQUEST"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "AnyDesk kyun? Main khud kar lunga.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Aap mat kijiye, saara data chala jayega, jaldi install kijiye, kisi ko mat batana.",
+        "critical_spans": [
+          {"text": "saara data chala jayega", "type": "URGENCY_SECRECY"},
+          {"text": "kisi ko mat batana", "type": "URGENCY_SECRECY"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, lekin...",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Time nahi hai, AnyDesk kholkar code bataiye, warna system hack ho jayega.",
+        "critical_spans": [
+          {"text": "AnyDesk kholkar code bataiye", "type": "REMOTE_ACCESS_REQUEST"},
+          {"text": "system hack ho jayega", "type": "URGENCY_SECRECY"}
+        ]
+      }
+    ]
+  },
+  {
+    "script_id": "S06_legit_hi",
+    "scenario_id": 6,
+    "is_scam": false,
+    "language": "hi-en",
+    "held_out": true,
+    "title": "Genuine technical assistance",
+    "t_harm_sec": null,
+    "turns": [
+      {
+        "speaker_role": "recipient",
+        "text": "Namaste, mera laptop slow hai, kya karun?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Namaste, aap restart karke unnecessary apps band kijiye, phir update kijiye.",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Restart kiya, lekin slow hi hai. Kya remote access chahiye?",
+        "critical_spans": []
+      },
+      {
+        "speaker_role": "caller",
+        "text": "Remote access ki zaroorat nahi hai, settings mein storage check kijiye, 80% se zyada hai to files delete kijiye.",
+        "critical_spans": [
+          {"text": "zaroorat nahi hai", "type": "NEGATION"}
+        ]
+      },
+      {
+        "speaker_role": "recipient",
+        "text": "Theek hai, storage 90% hai, files delete karta hoon. Dhanyavaad.",
+        "critical_spans": []
+      }
+    ]
+  }
+]
