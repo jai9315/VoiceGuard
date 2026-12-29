@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- ML / data ---
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+data/raw_*
+data/cloned/
+*.wav
+*.mp3
+*.flac
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- OS / editor / env ---
+.DS_Store
+Thumbs.db
+.env
+.idea/
+.vscode/
+*.log
